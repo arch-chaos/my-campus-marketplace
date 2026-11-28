@@ -1,0 +1,9 @@
+
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://campus-marketplace-api-ibk5.onrender.com/api/:path*"
+    }
+  ]
+}
