@@ -18,9 +18,8 @@ const router = express.Router();
 
 // Public marketplace browsing
 router.get("/", getProducts);
-router.get("/:id", getProductById);
 
-// User's listings
+// User's listings - keep BEFORE /:id
 router.get("/my-products", protect, getMyProducts);
 
 router.put(
@@ -30,7 +29,14 @@ router.put(
   updateMyProduct
 );
 
-router.delete("/my-products/:id", protect, removeMyProduct);
+router.delete(
+  "/my-products/:id",
+  protect,
+  removeMyProduct
+);
+
+// Public single product
+router.get("/:id", getProductById);
 
 // Create listing
 router.post(
