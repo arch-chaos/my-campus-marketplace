@@ -1,214 +1,131 @@
 
-<div align="center">
-
 # Campus Marketplace
 
-### Your Campus. Your Marketplace. One Community.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=4F46E5&center=true&vCenter=true&width=650&lines=Campus+Marketplace;Buy%2C+Sell+%26+Exchange+Within+Your+Campus;A+Student-Focused+Marketplace" alt="Campus Marketplace animated title" />
+</p>
 
-A dedicated student-to-student marketplace that makes buying and selling within a university campus simple, secure, and convenient.
+<p align="center">
+  A full-stack marketplace platform that allows students to buy and sell products within their campus.
+</p>
 
-<br/>
+<p align="center">
+  <a href="https://campus-marketplace-rosy.vercel.app/">
+    <img src="https://img.shields.io/badge/Live%20Website-Visit%20Now-4F46E5?style=for-the-badge" alt="Live Website" />
+  </a>
+  <a href="https://github.com/arch-chaos/my-campus-marketplace">
+    <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github" alt="GitHub Repository" />
+  </a>
+</p>
 
-![React](https://img.shields.io/badge/React-2025-blue?style=for-the-badge&logo=react)
-![Node.js](https://img.shields.io/badge/Node.js-Backend-green?style=for-the-badge&logo=nodedotjs)
-![Express](https://img.shields.io/badge/Express.js-API-black?style=for-the-badge&logo=express)
-![MongoDB](https://img.shields.io/badge/MongoDB-Database-green?style=for-the-badge&logo=mongodb)
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow?style=for-the-badge&logo=javascript)
-![Vite](https://img.shields.io/badge/Vite-Frontend-purple?style=for-the-badge&logo=vite)
-
-<br/>
-
-[Live Demo](https://campus-marketplace-rosy.vercel.app) •
-[Report Bug](https://github.com/arch-chaos/Campus-Marketplace/issues) •
-[Request Feature](https://github.com/arch-chaos/Campus-Marketplace/issues)
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/React-Frontend-61DAFB?style=flat-square&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Node.js-Backend-339933?style=flat-square&logo=node.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express.js-API-000000?style=flat-square&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-Database-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/Deployed-Vercel%20%26%20Render-000000?style=flat-square" />
+</p>
 
 ---
 
 ## Overview
 
-Campus Marketplace is a full-stack web application designed to create a dedicated buying and selling ecosystem for university students.
+Campus Marketplace is a full-stack web application designed to make buying and selling within a college campus easier.
 
-Students can discover products listed by other students, sell their unused items, manage shopping carts and wishlists, make payments, and track their orders — all through a single platform.
+Students can explore products listed by other students, upload their own products, manage their listings, add items to their cart or wishlist, and complete purchases through an integrated payment system.
 
-Unlike traditional e-commerce platforms, Campus Marketplace focuses on student communities, making it easier to exchange products within a shared campus environment.
+The platform focuses on providing a simple and convenient marketplace experience specifically for the campus community.
 
-The platform is built using the MERN stack with additional integrations for image storage, email verification, and online payments.
+## Live Deployment
+
+| Component | Platform | Link |
+|---|---|---|
+| Frontend | Vercel | [Open Website](https://campus-marketplace-rosy.vercel.app/) |
+| Backend API | Render | [Open API](https://campus-marketplace-api-ibk5.onrender.com/) |
+| Source Code | GitHub | [View Repository](https://github.com/arch-chaos/my-campus-marketplace) |
 
 ## Features
 
-<table>
-<tr>
-<td width="50%">
-
-### Authentication & Security
-- User registration and login
-- Secure password handling
-- JWT-based authentication
-- HTTP-only authentication cookies
-- Email OTP verification
-- Protected routes
-- Verified-user restrictions
-
-</td>
-<td width="50%">
+### Authentication and Account Security
+- User registration and login.
+- Email OTP verification.
+- JWT-based authentication.
+- Protected routes for authenticated users.
+- Password management.
+- Account details management.
 
 ### Marketplace
-- Browse available products
-- View detailed product information
-- Product categories and conditions
-- Search and product discovery
-- Multiple product images
-- Student product listings
+- Browse available campus products.
+- View individual product details.
+- Search and explore product listings.
+- Upload products with images.
+- Edit and delete personal listings.
+- Manage product availability and stock.
 
-</td>
-</tr>
-<tr>
-<td width="50%">
+### Shopping
+- Add products to cart.
+- Update product quantities.
+- Add products to wishlist.
+- Review cart before checkout.
+- Stock validation during purchasing.
 
-### Shopping Experience
-- Add products to cart
-- Update product quantities
-- Wishlist functionality
-- Stock availability checks
-- Checkout process
-- Campus pickup support
+### Orders and Payments
+- Integrated Razorpay payment gateway.
+- Secure payment verification.
+- Order creation and management.
+- Order history.
+- Downloadable invoices.
 
-</td>
-<td width="50%">
-
-### Seller Dashboard
-- Create product listings
-- Upload product images
-- Manage personal listings
-- Edit product information
-- Update stock availability
-- Delete eligible listings
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### Payments & Orders
-- Razorpay payment integration
-- Test-mode payment processing
-- Order creation and tracking
-- Order history
-- Payment status management
-- Invoice generation
-
-</td>
-<td width="50%">
-
-### Account Management
-- Profile management
-- Profile picture management
-- Email verification
-- Password management
-- Account details
-- Orders and purchase history
-
-</td>
-</tr>
-</table>
-
-## Screenshots
-
-<div align="center">
-
-<!-- Add your project screenshots to client/public/screenshots/ -->
-
-| Marketplace | Product Details |
-|:---:|:---:|
-| ![Marketplace](client/public/screenshots/marketplace.png) | ![Product Details](client/public/screenshots/product-details.png) |
-
-| Shopping Cart | Seller Dashboard |
-|:---:|:---:|
-| ![Cart](client/public/screenshots/cart.png) | ![My Listings](client/public/screenshots/my-listings.png) |
-
-| Login | User Profile |
-|:---:|:---:|
-| ![Login](client/public/screenshots/login.png) | ![Profile](client/public/screenshots/profile.png) |
-
-</div>
+### User Profile
+- Manage personal account information.
+- Upload and update profile pictures.
+- View personal product listings.
+- Track orders and purchase history.
 
 ## Technology Stack
 
-### Frontend
-
 | Technology | Purpose |
 |---|---|
-| React.js | Component-based user interface |
-| Vite | Development server and build tool |
+| React.js | Frontend user interface |
+| Vite | Frontend development and build tool |
 | JavaScript | Application logic |
-| CSS3 | Styling and responsive layouts |
-| Axios | HTTP requests to backend APIs |
-| React Router | Client-side navigation |
-
-### Backend
-
-| Technology | Purpose |
-|---|---|
-| Node.js | JavaScript runtime |
-| Express.js | REST API and server framework |
+| CSS | Styling and responsive layouts |
+| Node.js | Backend runtime |
+| Express.js | Backend API and routing |
 | MongoDB Atlas | Cloud database |
-| Mongoose | MongoDB object modelling |
-| JSON Web Token | User authentication |
-| bcrypt | Password hashing |
-| Multer | Image upload handling |
-| Cloudinary | Cloud image storage |
-| Razorpay | Payment gateway |
+| Mongoose | Database modelling and queries |
+| JWT | Authentication |
+| Cloudinary | Product image storage |
+| Razorpay | Payment integration |
 | Brevo | Email OTP delivery |
-| PDFKit | Invoice generation |
+| Vercel | Frontend deployment |
+| Render | Backend deployment |
+| Git and GitHub | Version control |
 
 ## System Architecture
-
-Campus Marketplace follows a client-server architecture.
 
 ```mermaid
 flowchart TD
     A[Student / User] --> B[React Frontend]
-    B --> C[Axios API Service]
-    C --> D[Express.js Backend]
+    B --> C[Axios API Requests]
+    C --> D[Express Backend]
     D --> E[Authentication Middleware]
-    E --> F[Route Handlers]
-    F --> G[Controllers]
-    G --> H[Mongoose Models]
-    H --> I[(MongoDB Atlas)]
+    E --> F[Controllers]
+    F --> G[Mongoose Models]
+    G --> H[(MongoDB Atlas)]
 
-    G --> J[Cloudinary]
-    G --> K[Brevo Email Service]
-    G --> L[Razorpay Payment Gateway]
+    F --> I[Cloudinary]
+    F --> J[Brevo Email Service]
+    F --> K[Razorpay Payment Gateway]
 
-    I --> G
-    J --> G
-    K --> G
-    L --> G
-
-    G --> D
-    D --> C
-    C --> B
-    B --> A
+    B --> L[Vercel Hosting]
+    D --> M[Render Hosting]
 ```
-
-### How It Works
-
-1. A user interacts with the React frontend.
-2. Axios sends an HTTP request to the Express backend.
-3. Express routes identify the requested operation.
-4. Middleware handles authentication, authorization, and request validation where required.
-5. Controllers execute application logic.
-6. Mongoose communicates with MongoDB Atlas.
-7. External services handle tasks such as image storage, email delivery, and payments.
-8. The backend returns a JSON response to the frontend.
-9. React updates the interface based on the response.
 
 ## Project Structure
 
 ```text
-Campus-Marketplace/
+my-campus-marketplace/
 │
 ├── client/
 │   ├── public/
@@ -225,29 +142,10 @@ Campus-Marketplace/
 │   │   │   └── useAuth.js
 │   │   │
 │   │   ├── pages/
-│   │   │   ├── AccountDetails.jsx
-│   │   │   ├── Cart.jsx
-│   │   │   ├── Chat.jsx
-│   │   │   ├── Checkout.jsx
-│   │   │   ├── Home.jsx
-│   │   │   ├── Login.jsx
-│   │   │   ├── MyListings.jsx
-│   │   │   ├── MyOrders.jsx
-│   │   │   ├── Orders.jsx
-│   │   │   ├── ProductDetails.jsx
-│   │   │   ├── Products.jsx
-│   │   │   ├── Profile.jsx
-│   │   │   ├── SellProduct.jsx
-│   │   │   ├── Signup.jsx
-│   │   │   └── Wishlist.jsx
-│   │   │
 │   │   ├── services/
 │   │   │   └── api.js
-│   │   │
 │   │   ├── App.jsx
-│   │   ├── App.css
-│   │   ├── index.css
-│   │   └── main.jsx
+│   │   └── index.css
 │   │
 │   ├── package.json
 │   └── vite.config.js
@@ -259,62 +157,32 @@ Campus-Marketplace/
 │   │   └── razorpay.js
 │   │
 │   ├── controllers/
-│   │   ├── accountController.js
-│   │   ├── authController.js
-│   │   ├── cartController.js
-│   │   ├── orderController.js
-│   │   ├── otpController.js
-│   │   ├── productController.js
-│   │   └── wishlistController.js
-│   │
 │   ├── middleware/
-│   │   ├── authMiddleware.js
-│   │   ├── requireVerifiedEmail.js
-│   │   └── uploadMiddleware.js
-│   │
 │   ├── models/
-│   │   ├── EmailOtp.js
-│   │   ├── Order.js
-│   │   ├── Product.js
-│   │   └── User.js
-│   │
 │   ├── routes/
-│   │   ├── accountRoutes.js
-│   │   ├── authRoutes.js
-│   │   ├── cartRoutes.js
-│   │   ├── historyRoutes.js
-│   │   ├── orderRoutes.js
-│   │   ├── paymentRoutes.js
-│   │   ├── productRoutes.js
-│   │   └── wishlistRoutes.js
-│   │
 │   ├── utils/
-│   │   ├── generateToken.js
-│   │   ├── otpUtils.js
-│   │   └── sendOtpEmail.js
-│   │
 │   ├── server.js
 │   └── package.json
 │
 └── README.md
 ```
 
-## Installation & Setup
+## Getting Started
 
 ### Prerequisites
 
-Make sure you have the following installed:
+Make sure the following are installed:
 
-- [Node.js](https://nodejs.org/)
-- [MongoDB Atlas](https://www.mongodb.com/atlas)
-- [Git](https://git-scm.com/)
-- A code editor such as [Visual Studio Code](https://code.visualstudio.com/)
+- Node.js
+- npm
+- Git
+- MongoDB Atlas account
 
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/arch-chaos/Campus-Marketplace.git
-cd Campus-Marketplace
+git clone https://github.com/arch-chaos/my-campus-marketplace.git
+cd my-campus-marketplace
 ```
 
 ### 2. Install Frontend Dependencies
@@ -335,204 +203,106 @@ npm install
 
 ### 4. Configure Environment Variables
 
-Create a `.env` file inside the `server` directory.
+Create a `.env` file inside the `server` directory and configure the required database, authentication, email, image-storage, and payment credentials.
 
-```env
-PORT=5000
-MONGO_URI=your_mongodb_connection_string
-JWT_SECRET=your_jwt_secret
-CLIENT_URL=http://localhost:5173
+Create a `.env` file inside the `client` directory for the frontend API URL.
 
-CLOUDINARY_CLOUD_NAME=your_cloudinary_cloud_name
-CLOUDINARY_API_KEY=your_cloudinary_api_key
-CLOUDINARY_API_SECRET=your_cloudinary_api_secret
+Never upload environment files or secret credentials to GitHub.
 
-RAZORPAY_KEY_ID=your_razorpay_key_id
-RAZORPAY_KEY_SECRET=your_razorpay_key_secret
-
-BREVO_API_KEY=your_brevo_api_key
-BREVO_SENDER_EMAIL=your_verified_sender_email
-```
-
-Create a `.env` file inside the `client` directory.
-
-```env
-VITE_API_URL=http://localhost:5000
-```
-
-Never commit environment files, API keys, database credentials, or payment secrets to GitHub.
-
-### 5. Start the Backend
+### 5. Run the Backend
 
 ```bash
 cd server
 npm run dev
 ```
 
-### 6. Start the Frontend
+### 6. Run the Frontend
 
 ```bash
 cd client
 npm run dev
 ```
 
-Open the application:
+Open the local frontend URL displayed by Vite in your terminal.
 
-```text
-http://localhost:5173
+## Application Workflow
+
+```mermaid
+flowchart TD
+    A[Open Campus Marketplace] --> B{Logged In?}
+    B -- No --> C[Register or Login]
+    C --> D[Email Verification]
+    D --> E[Access Marketplace]
+    B -- Yes --> E
+
+    E --> F[Browse Products]
+    E --> G[Sell a Product]
+    E --> H[Wishlist]
+    F --> I[Add to Cart]
+    I --> J[Checkout]
+    J --> K[Razorpay Payment]
+    K --> L[Payment Verification]
+    L --> M[Order Confirmation]
+    M --> N[Order History]
 ```
 
-## Application Modules
+## Backend Architecture
 
-### 1. Authentication Module
+The backend follows a modular structure to keep different responsibilities separated.
 
-Handles user registration, login, logout, and session management.
+| Folder | Responsibility |
+|---|---|
+| `config` | Database and external service configuration |
+| `controllers` | Application logic for API requests |
+| `middleware` | Authentication, verification and file-upload processing |
+| `models` | MongoDB database schemas |
+| `routes` | API endpoint definitions |
+| `utils` | Reusable helper functions |
+| `server.js` | Express application setup and route registration |
 
-- JWT-based authentication.
-- Secure HTTP-only cookies.
+## Security
+
+The application includes several security-related measures:
+
 - Password hashing.
-- Email OTP verification.
-- Protected application functionality.
-
-### 2. Product Management Module
-
-Allows students to create and manage product listings.
-
-- Product title and description.
-- Price and stock information.
-- Product category and condition.
-- Multiple product images.
-- Seller ownership validation.
-- Listing availability management.
-
-### 3. Cart & Wishlist Module
-
-Provides shopping-related functionality.
-
-- Add and remove cart items.
-- Update quantities.
-- Check stock availability.
-- Save products to wishlist.
-- Calculate cart totals.
-
-### 4. Payment & Order Module
-
-Handles checkout and payment processing.
-
-- Razorpay integration.
-- Payment verification.
-- Order management.
-- Purchase history.
-- Invoice generation.
-
-### 5. Account Management Module
-
-Allows users to manage their account information.
-
-- Update personal details.
-- Manage profile pictures.
-- Change account credentials.
-- Manage email verification.
-- Access order information.
-
-## Security Considerations
-
-Security is an important part of Campus Marketplace.
-
-- Passwords are stored using hashing rather than plain text.
-- JWT authentication is used to identify logged-in users.
-- HTTP-only cookies help protect authentication tokens from JavaScript access.
-- Protected backend routes restrict unauthorized access.
-- Email verification adds an additional account-verification layer.
-- Product ownership checks prevent users from modifying other users' listings.
-- Stock validation helps prevent purchases beyond available inventory.
-- Environment variables keep sensitive configuration outside source code.
-- Payment verification is handled through the payment integration.
+- JWT-based authentication.
+- HTTP-only authentication cookies.
+- Protected backend routes.
+- Email verification.
+- Input and file-upload validation.
+- Restricted image uploads.
+- Rate limiting for authentication and OTP requests.
+- Environment variables for sensitive credentials.
 
 ## Deployment
 
-The application is deployed using cloud-based hosting services.
+The application is deployed using separate frontend and backend hosting services.
 
-| Component | Platform |
-|---|---|
-| Frontend | Vercel |
-| Backend | Render |
-| Database | MongoDB Atlas |
-| Image Storage | Cloudinary |
-| Payment Gateway | Razorpay |
-| Email Service | Brevo |
+- **Frontend:** Vercel
+- **Backend:** Render
+- **Database:** MongoDB Atlas
+- **Image Storage:** Cloudinary
 
-### Live Application
-
-**Frontend:** https://campus-marketplace-rosy.vercel.app
-
-**Backend:** https://campus-marketplace-api-ibk5.onrender.com
+The React frontend communicates with the Express backend through API requests. The backend handles authentication, database operations, business logic, and integrations with external services.
 
 ## Future Improvements
 
-- Advanced product filtering and sorting.
-- Real-time student-to-student messaging.
-- Campus-specific user verification.
-- Improved seller analytics.
-- Product ratings and reviews.
-- Enhanced mobile responsiveness.
-- Notification system for orders and listings.
-- Additional payment and delivery options.
+- Improved product filtering and sorting.
+- Enhanced analytics dashboard.
+- Better mobile experience.
+- Additional marketplace management features.
+- Further performance and security improvements.
 
-## Contributing
+## Author
 
-Contributions and suggestions are welcome.
+**Vishal Jangir**
 
-1. Fork the repository.
-2. Create a feature branch.
+B.Tech – Computer Science and Engineering (Cybersecurity)
 
-```bash
-git checkout -b feature/your-feature
-```
-
-3. Make your changes.
-4. Commit your changes.
-
-```bash
-git add .
-git commit -m "Add: your feature description"
-```
-
-5. Push your branch.
-
-```bash
-git push origin feature/your-feature
-```
-
-6. Open a Pull Request.
-
-Please ensure your changes are tested before submitting a pull request.
-
-## Team
-
-Developed as a collaborative academic capstone project.
-
-| Contributor | GitHub |
-|---|---|
-| Vishal | [@arch-chaos](https://github.com/arch-chaos) |
-| Kunal | [GitHub](https://github.com/) |
-| Ravi | [GitHub](https://github.com/) |
-| Royal | [GitHub](https://github.com/) |
-
-## License
-
-This project is developed for academic and educational purposes.
+[GitHub Repository](https://github.com/arch-chaos/my-campus-marketplace)
 
 ---
 
-<div align="center">
-
-### Campus Marketplace
-
-**Connecting students through a smarter campus economy.**
-
-If you find this project interesting, consider giving it a ⭐
-
-[Back to Top](#campus-marketplace)
-
-</div>
+<p align="center">
+  Made as an individual full-stack development project.
+</p>
